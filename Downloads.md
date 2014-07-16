@@ -1,1 +1,1 @@
-An alpha release of Hedgehog will be available here soon!
+An alpha release of Hedgehog 2.0.0 will be available here soon!
