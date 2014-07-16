@@ -1,3 +1,5 @@
+Hedgehog is an open source project and welcomes contributions from users. 
+
 The preferred method of code contribution is:
 * Create an issue in the issue tracker with either type 'bug' (for bug fixes) or 'enhancement' (for features) describing the bug/feature 
 * Fork the Hedgehog GitHub repository
