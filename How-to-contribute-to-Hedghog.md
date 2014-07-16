@@ -1,0 +1,8 @@
+The preferred method of code contribution is:
+* Create an issue in the issue tracker with either type 'bug' (for bug fixes) or 'enhancement' (for features) describing the bug/feature 
+* Fork the Hedgehog GitHub repository
+* Create a feature branch with the name 'IssueTitle_#ID' using the title and ID from the issue created above
+* Create a pull request from the feature branch
+* Wait for the pull request to be reviewed!
+
+Alternatively patch files can be attached directly to issues, but reviewing code submitted this way may take a little longer. 
