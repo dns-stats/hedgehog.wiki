@@ -2,5 +2,5 @@ Hedgehog was originally developed for [ICANN](http://www.icann.org/) by [Sinodun
 
 The Hedgehog code is now being generalised and re-factored to support use by other operators and the greater DNS community. This has involved changes to the configuration, addition of multiple server support and enhancements to the maintenance scripts. As a result of these changes the first open source version of Hedgehog will be the 2.0.0 release.
 
-Hedgehog consumes the XML (or DAT) data produced by the DSC tool and stores the processed data in a PostgreSQL database. The data is presented via a web interface which uses R, R-Apache, HTML5, javascript and googleViz. A long term goal is utilise R to add statistical analysis capabilities to the front end.   
+Hedgehog consumes the XML (or DAT) data produced by the DSC tool and stores the processed data in a PostgreSQL database. The data is presented via a web interface which uses R, R-Apache, HTML5, javascript and googleViz. A long term goal is to utilise R to add statistical analysis capabilities to the front end.   
 
