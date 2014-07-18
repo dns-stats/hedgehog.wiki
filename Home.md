@@ -12,7 +12,7 @@ http://hedgehog.dns.icann.org/
 
 ### Latest release
 
-An alpha release of the code will be available here soon: [[Downloads]]
+An alpha release of the code will be available here soon (August 2014): [[Downloads]]
 
 ### Product Features
 
