@@ -31,4 +31,4 @@ See the [[Documentation]] page for installation and user guides.
 
 * Report a bug via the [issue tracker](https://github.com/dns-stats/hedgehog/issues).
 * Request a feature via the [issue tracker](https://github.com/dns-stats/hedgehog/issues)
-* Join the ]dsn-stats-users] (https://mm.dns-stats.org/mailman/listinfo/dns-stats-users) mailing list.
+* Join the [dsn-stats-users] (https://mm.dns-stats.org/mailman/listinfo/dns-stats-users) mailing list.
