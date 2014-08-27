@@ -6,7 +6,7 @@ Hedgehog is an alternative to the DSC presenter application which can be used to
 
 Hedgehog was initially developed for [ICANN](http://www.icann.org/) by [Sinodun IT](http://sinodun.com/) and is now being released open source under the Apache License, Version 2.0. For more on Hedgehog see the [[About]] page
 
-### See it it action:
+### See it in action:
 
 http://hedgehog.dns.icann.org/
 
