@@ -1,1 +1,1 @@
-An alpha release of Hedgehog 2.0.0 will be available here soon!
+* [2.0.0a1 release] (https://github.com/dns-stats/hedgehog/archive/2.0.0a1.zip)
