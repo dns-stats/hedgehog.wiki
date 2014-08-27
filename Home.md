@@ -12,7 +12,8 @@ http://hedgehog.dns.icann.org/
 
 ### Latest release
 
-An alpha release of the code will be available here soon (August 2014): [[Downloads]]
+**Update 2014-08-27**
+2.0.0a1: An alpha release of the code is now available. Installation instructions are available here [[Documentation]] or see the [[Downloads]] page. 
 
 ### Product Features
 
