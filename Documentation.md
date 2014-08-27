@@ -1,5 +1,4 @@
-Hedgehog is currently only supported on Ubuntu. 
+The documentation is currently available in PDF format - click the links to download or grab from the docs folder in the Hedeghog source.   
 
-* ![Installation guide] (https://raw.github.com/dns-stats/hedgehog/wiki/Hedgehog_User_Guide.pdf)
-* [Installation guide] (https://raw.github.com/dns-stats/hedgehog/wiki/Hedgehog_User_Guide.pdf)
-* User manual
+* [Installation guide] (Hedgehog_User_Guide.pdf)
+* User manu
