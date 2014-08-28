@@ -4,4 +4,4 @@ We are pleased to announce the release of 2.0.0a1 of Hedgehog. This is an alpha 
 
 https://github.com/dns-stats/hedgehog/releases/tag/2.0.0a1
 
-Note that there may some minor changes to the installation and database schema (which may not be backwards compatible) so this is not yet a beta. We hope to have a beta available in early September. 
+Note that there may some minor changes to the installation and database schema (which may not be backwards compatible) so this is not yet at beta. We plan to have a beta available in early September. 
