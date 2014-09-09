@@ -14,7 +14,6 @@ Documentation: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog
 
 **NOTES**:
 * The planned database schema changes are now complete. In the unlikely event of further changes during the beta phase upgrade scripts will be provided to ensure backwards compatibility.
-***
 
 ### 2014-08-27: 2.0.0a1 is released
 
