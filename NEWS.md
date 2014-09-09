@@ -6,13 +6,13 @@ The first beta release of Hedgehog is now available for testing:
 
 **Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
-**CHANGELOG**:
+**Changelog**:
 * Database schema changes: Plot table split into 3 and replaced by a view. Added explicit handling of plots based on 2 datasets. ****** Database version bumped - not backwards compatible *****
 * Added new config option 'default_interactive_plot_type' to hedgehog_gui.yaml. This can be used to generate SVG interactive plots instead of the default interactive plots which require Flash.
 * Issue-#1: hedgehog_gui.yaml configuration file is now installed in `<prefix>/etc/hedgeghog`
 * Database version mismatch now reported correctly in the GUI
 
-**NOTES**:
+**Notes**:
 * The planned database schema changes are now complete. In the unlikely event of further changes during the beta phase upgrade scripts will be provided to ensure backwards compatibility.
 
 ### 2014-08-27: 2.0.0a1 is released
