@@ -2,9 +2,9 @@
 
 The first beta release of Hedgehog is now available for testing:
 
-Download:      [2.0.0b1] (https://github.com/dns-stats/hedgehog/archive/2.0.0b1.tar.gz)
+**Download**:      [2.0.0b1] (https://github.com/dns-stats/hedgehog/archive/2.0.0b1.tar.gz)
 
-Documentation: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 **CHANGELOG**:
 * Database schema changes: Plot table split into 3 and replaced by a view. Added explicit handling of plots based on 2 datasets. ****** Database version bumped - not backwards compatible *****
