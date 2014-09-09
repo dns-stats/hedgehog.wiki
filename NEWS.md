@@ -3,6 +3,7 @@
 The first beta release of Hedgehog is now available for testing:
 
 **Download**:      [2.0.0b1] (https://github.com/dns-stats/hedgehog/archive/2.0.0b1.tar.gz)
+
 **SHA256 Checksum**: 7e862e39a8b563ed1bf262d0e92af3cf5e2e65523fda0bdcc243f01810b672f1
 
 **Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
