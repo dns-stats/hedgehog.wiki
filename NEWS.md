@@ -3,6 +3,7 @@
 The first beta release of Hedgehog is now available for testing:
 
 Download:      [2.0.0b1] (https://github.com/dns-stats/hedgehog/archive/2.0.0b1.tar.gz)
+
 Documentation: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 ##### CHANGELOG:
