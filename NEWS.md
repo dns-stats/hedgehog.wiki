@@ -1,4 +1,4 @@
-### 2014-09-09 - 2.0.0b1 is released
+### 2014-09-09: 2.0.0b1 is released
 
 The first beta release of Hedgehog is now available for testing:
 
@@ -6,7 +6,7 @@ Download:      [2.0.0b1] (https://github.com/dns-stats/hedgehog/archive/2.0.0b1.
 
 Documentation: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
-##### CHANGELOG:
+**CHANGELOG**:
 * Database schema changes: Plot table split into 3 and replaced by a view. Added explicit handling of plots based on 2 datasets. ****** Database version bumped - not backwards compatible *****
 * Added new config option 'default_interactive_plot_type' to hedgehog_gui.yaml. This can be used to generate SVG interactive plots instead of the default interactive plots which require Flash.
 * Issue-#1: hedgehog_gui.yaml configuration file is now installed in /etc/hedgeghog
@@ -15,7 +15,7 @@ Documentation: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog
 
 ***
 
-### 2014-08-27 - 2.0.0a1 is released
+### 2014-08-27: 2.0.0a1 is released
 
 We are pleased to announce the release of 2.0.0a1 of Hedgehog. This is an alpha release for testing purposes - all feedback is welcomed!
 
