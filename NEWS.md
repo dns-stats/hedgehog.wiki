@@ -12,7 +12,8 @@ Documentation: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog
 * Issue-#1: hedgehog_gui.yaml configuration file is now installed in /etc/hedgeghog
 * Database version mismatch now reported correctly in the GUI
 
-
+**NOTES**:
+* The planned database schema changes are now complete. In the unlikely event of further changes during the beta phase upgrade scripts will be provided to ensure backwards compatibility.
 ***
 
 ### 2014-08-27: 2.0.0a1 is released
