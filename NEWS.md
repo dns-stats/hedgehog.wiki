@@ -1,4 +1,4 @@
-### 2014-05-05: 2.0.0b2 is released
+### 2015-05-05: 2.0.0b2 is released
 
 The latest beta release of Hedgehog is now available for testing:
 
