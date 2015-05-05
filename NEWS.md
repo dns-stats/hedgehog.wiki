@@ -1,3 +1,31 @@
+### 2014-05-05: 2.0.0b2 is released
+
+The latest beta release of Hedgehog is now available for testing:
+
+**Download**:      [2.0.0b2] (https://github.com/dns-stats/hedgehog/archive/2.0.0b2.tar.gz)
+
+**SHA256 Checksum**: b6fe42e661524472999d7f8251ff315c74be57fe5eef0464aef0a60664ebd741
+
+**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+
+**Changelog**:
+* Support for Vagrant Provisioning (thanks melalj)
+* Various installation changes to support packaging (thanks arhbkb)
+* Changed the yaml parsing to use the Perl YAML::Tiny library
+* Changed the default_interactive_plot_type to svg (instead of flash)
+* Static Traffic Volume plot is now faceted by Transport vs IP version
+* Traffic Query/Response Difference plots added (requires R package dplyr)
+* RPostgreSQLHelper installed as separate package. This requires running
+ 'make install ; make install-rpg' on installation now.
+* Added vertical axis labels to googlevis line charts
+* Added node_id index to data tables
+* Added support for connecting to a remote database and password support
+* Fixed color palette in annotated charts
+* Work around for bug: mages/googleVis#14
+* Improved old xml tar script
+* Improvements to database creation and upgrade scripts
+
+
 ### 2014-09-09: 2.0.0b1 is released
 
 The first beta release of Hedgehog is now available for testing:
