@@ -1,3 +1,29 @@
+### 2015-05-29: 2.0.0rc1 is released
+
+A release candidate of Hedgehog is now available for testing:
+
+**Download**:      [2.0.0rc1] (https://github.com/dns-stats/hedgehog/archive/2.0.0rc1.tar.gz)
+
+**SHA256 Checksum**: dc87e0ecb257b1cce5687cd082296750eeaa204b879009b67d1a8674551ddc51
+
+**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+
+**Changelog**:
+* Allow building of just the data manager or just the web interface by adding
+  --disable-web and --disable-data-manager options to configure
+* Installed tools in libexec/hedgehog/ and removed hedgehog prefix and 
+  .sh extension
+* Created a hedgehogctl control script to wrap the tools.
+* Renamed several tools and made arguments consistent. Separate the RSSAC report
+  scripts to better align with split installs
+* Improved install instructions
+* Removed the install-rpg target and made installation of the RPostgreSQLHelper
+  consistent with other R packages that need installing.
+* Add missing check for SED in configure
+
+Note: A debian package for 2.0 should be available shortly (thanks Ondrej Sury)
+
+
 ### 2015-05-05: 2.0.0b2 is released
 
 The latest beta release of Hedgehog is now available for testing:
