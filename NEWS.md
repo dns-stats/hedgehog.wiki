@@ -1,3 +1,17 @@
+### 2015-07-11: 2.0.0rc2 is released
+
+A release candidate of Hedgehog is now available for testing:
+
+**Download**:      [2.0.0rc2] (https://github.com/dns-stats/hedgehog/archive/2.0.0rc2.tar.gz)
+
+**SHA256 Checksum**: 5eda248f3fb7929b6398cee72090d048ccd698a6eeef21479f9765ab752cb881
+
+**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+
+**Changelog**:
+* Documentation source is added to support packaging. Users already using rc1 do not need to upgrade to this release.
+
+
 ### 2015-05-29: 2.0.0rc1 is released
 
 A release candidate of Hedgehog is now available for testing:
