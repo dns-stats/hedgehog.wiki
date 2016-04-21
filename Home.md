@@ -14,7 +14,7 @@ http://hedgehog.dns.icann.org/
 
 **Update 2016-04-20**
 
-2.1.0b2: A beta release of 2.1.0 is now available see the [[NEWS]] page for more details.
+2.1.0b2: A beta release of 2.1.0 is now available see the [[NEWS]] page for more details. The 2.1 release is code named 'Daurian'.
 
 Installation instructions are available here [[Documentation]] or get the code from the [[Downloads]] page. 
 
