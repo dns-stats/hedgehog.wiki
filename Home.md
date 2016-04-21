@@ -12,9 +12,9 @@ http://hedgehog.dns.icann.org/
 
 ### Latest release
 
-**Update 2015-07-11**
+**Update 2016-04-20**
 
-2.0.0rc2: A release candidate of the 2.0.0 release is now available see the [[NEWS]] page for more details.
+2.1.0b2: A beta release of 2.1.0 is now available see the [[NEWS]] page for more details.
 
 Installation instructions are available here [[Documentation]] or get the code from the [[Downloads]] page. 
 
