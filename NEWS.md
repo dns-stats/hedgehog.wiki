@@ -1,3 +1,16 @@
+### 2016-04-20: 2.1.0b2 is released
+
+A beta release of Hedgehog 2.1.0 (code name 'Daurain') is now available for testing:
+
+**Download**:      [2.1.0b2] (https://github.com/dns-stats/hedgehog/archive/2.1.0b2.tar.gz)
+
+**SHA256 Checksum**: 27fa22ec57ca3f05e1793baed1844b8d494d6514ab21031f322a3dd964a56313
+
+**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+
+**Changelog**:
+* See the [release] (https://github.com/dns-stats/hedgehog/releases/tag/2.1.0b2) for a full changelog
+
 ### 2015-07-11: 2.0.0rc2 is released
 
 A release candidate of Hedgehog is now available for testing:
