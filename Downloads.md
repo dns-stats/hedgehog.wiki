@@ -1,9 +1,10 @@
 Latest Development release
-* [2.1.0rc1 release] (https://github.com/dns-stats/hedgehog/archive/2.1.0rc1.tar.gz)
+* [2.1.0rc2 release] (https://github.com/dns-stats/hedgehog/archive/2.1.0rc2.tar.gz)
 
-SHA256 Checksum: 6b0575370dd7252f5419a0958438685642d98bb5446c0dd498eeaebe93c8e37c
+SHA256 Checksum: 1dc072d8b83a15df61d5e2b2e6b5bdb222fbb3182e9eb7810de425e8424093a4
 
 Older releases
+* [2.1.0rc1 release] (https://github.com/dns-stats/hedgehog/archive/2.1.0rc1.tar.gz)
 * [2.1.0b2 release] (https://github.com/dns-stats/hedgehog/archive/2.1.0b2.tar.gz)
 * [2.0.0rc2 release] (https://github.com/dns-stats/hedgehog/archive/2.0.0rc2.tar.gz)
 * [2.0.0rc1 release] (https://github.com/dns-stats/hedgehog/archive/2.0.0rc1.tar.gz)

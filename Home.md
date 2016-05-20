@@ -12,9 +12,9 @@ http://hedgehog.dns.icann.org/
 
 ### Latest release
 
-**Update 2016-05-11**
+**Update 2016-05-20**
 
-2.1.0rc1: A release candidate of 2.1.0 is now available see the [[NEWS]] page for more details. The 2.1 release is code named 'Daurian'.
+2.1.0rc2: A release candidate of 2.1.0 is now available see the [[NEWS]] page for more details. The 2.1 release is code named 'Daurian'.
 
 Installation instructions are available here [[Documentation]] or get the code from the [[Downloads]] page. 
 

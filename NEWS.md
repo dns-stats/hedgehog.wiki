@@ -1,3 +1,18 @@
+### 2016-05-20: 2.1.0rc2 is released
+
+A second release candidate of Hedgehog 2.1.0 (code name 'Daurain') is now available for testing:
+
+**Download**:      [2.1.0rc2] (https://github.com/dns-stats/hedgehog/archive/2.1.0rc2.tar.gz)
+
+**SHA256 Checksum**: 1dc072d8b83a15df61d5e2b2e6b5bdb222fbb3182e9eb7810de425e8424093a4
+
+**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+
+**Changelog**:
+* Add default server for drop down as a config option
+* Fix alphabetical sorting of Country/City/Instance in node tab
+* Fix detection of correct user when running from cron jobs
+
 ### 2016-05-11: 2.1.0rc1 is released
 
 A release candidate of Hedgehog 2.1.0 (code name 'Daurain') is now available for testing:
