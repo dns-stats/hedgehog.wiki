@@ -1,3 +1,19 @@
+### 2016-06-03: 2.1.0rc3 is released
+
+A further release candidate of Hedgehog 2.1.0 (code name 'Daurain') is now available for testing:
+
+**Download**:      [2.1.0rc3] (https://github.com/dns-stats/hedgehog/archive/2.1.0rc3.tar.gz)
+
+**SHA256 Checksum**: afe4b86349db7930e31d45ccf3d69a2965e15a113ca5dd5522ce078e66160647
+
+**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+
+**Changelog**:
+* Add option to specify number of processes for refile_and_grok to use
+* Fix connection issue in update_tlds_from_zone script
+* Make hedgehogctl produce correct tools list for split installs
+* Minor documentation fixes
+
 ### 2016-05-20: 2.1.0rc2 is released
 
 A second release candidate of Hedgehog 2.1.0 (code name 'Daurain') is now available for testing:
