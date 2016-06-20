@@ -1,4 +1,4 @@
-Latest Development release
+Latest Production release
 * [2.1.0 release] (https://github.com/dns-stats/hedgehog/archive/2.1.0.tar.gz)
 
 SHA256 Checksum: 7434ec01d068f63e09a2539c3f11fae190c5cfb2d2f6b581586dad4908127377
