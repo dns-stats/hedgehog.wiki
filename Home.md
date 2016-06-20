@@ -16,6 +16,8 @@ http://hedgehog.dns.icann.org/
 
 2.1.0: We are pleased to announce that the production release of 2.1.0 is now available see the [[NEWS]] page for more details. The 2.1 release is code named 'Daurian'.
 
+Debian packages are available from ppa:dns-stats/presenter.
+
 Installation instructions are available here [[Documentation]] or get the code from the [[Downloads]] page. 
 
 ### Product Features
