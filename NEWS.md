@@ -1,3 +1,25 @@
+### 2016-08-17: 2.1.1 is released
+
+This is a bug fix release to address an urgent issue effecting the generation of next months DB partitions. Without this fix data imports will fail on 1st Oct 2016.
+
+*IMPORTANT*: After upgrading all users should manually run the following command to ensure the DB partitions for next month are successfully created:
+
+  sudo -u hedgehog hedgehogctl database_manage_partitions -m 2016-09
+
+**Latest Packages available from: ppa:dns-stats/presenter
+
+**Source code available at:      https://github.com/dns-stats/hedgehog
+
+**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+
+Changelog:
+* Fix issue with database_manage_partitions script where generating tables for
+  -09 and -10 months didn't work
+* Add additional check on input parameters
+* Modify instructions due to issue with latest build of rcpp
+* Migrate to install from packages only from 2.1.1
+
+
 ### 2016-06-20: 2.1.0 is released
 
 We are pleased to announce the production release of 2.1.0 (code name 'Daurain') is now available:

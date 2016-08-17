@@ -12,9 +12,9 @@ http://hedgehog.dns.icann.org/
 
 ### Latest release
 
-**Update 2016-06-20**
+**Update 2016-08-17**
 
-2.1.0: We are pleased to announce that the production release of 2.1.0 is now available see the [[NEWS]] page for more details. The 2.1 release is code named 'Daurian'.
+2.1.1: A bug fix release to 2.1.0 is now available. All existing users SHOULD upgrade immediately - see the [[NEWS]] page for more details. The 2.1 release is code named 'Daurian'.
 
 Debian packages are available from ppa:dns-stats/presenter.
 
