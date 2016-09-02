@@ -1,3 +1,14 @@
+### 2016-09-02: 2.2.0 is released
+
+**Latest Packages available from: ppa:dns-stats/presenter
+
+**Source code available at:      https://github.com/dns-stats/hedgehog
+
+**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+
+Changelog:
+* Add a new plot for DNSKEY queries vs ASN
+
 ### 2016-08-17: 2.1.1 is released
 
 This is a bug fix release to address an urgent issue effecting the generation of next months DB partitions. Without this fix data imports will fail on 1st Oct 2016.
