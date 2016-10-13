@@ -1,3 +1,26 @@
+### 2016-10-13: 2.3.0 is released
+
+**Latest Packages available from: ppa:dns-stats/presenter
+
+**Source code available at:      https://github.com/dns-stats/hedgehog
+
+**Documentation: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+
+**Upgrade procedure: [Upgrade] (https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
+
+Changelog:
+* Add ability to filter the server addresses displayed in the 'By server IP
+  address' plot. Controlled by the database_update_service_addr script.
+* Add new 'By region' graph which is now the default. This graph always groups
+  the results by Region. The 'By node' graph now always displays a line per node
+  regardless of the node selection (previously it grouped by Region when all
+  nodes were selected).
+* Default plot is now a configuration option. To specify a plot use the 'Hedgehog
+  internal plot name' as listed in the User Guide.
+* Update RSSAC report header format to match RSSC002v3 report.
+* Enhancements to datafiles_create_summary script.
+
+
 ### 2016-09-02: 2.2.0 is released
 
 **Latest Packages available from: ppa:dns-stats/presenter

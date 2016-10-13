@@ -12,9 +12,9 @@ http://hedgehog.dns.icann.org/
 
 ### Latest release
 
-**Update 2016-09-02**
+**Update 2016-010-13**
 
-2.2.0: The 2.2.0 release of Hedgehog is available - see the [[NEWS]] page for more details. The 2.x release is code named 'Daurian'.
+2.3.0: The 2.3.0 release of Hedgehog is available - see the [[NEWS]] page for more details. The 2.3 release is code named 'Four-toed'.
 
 Debian packages are available from ppa:dns-stats/presenter.
 
