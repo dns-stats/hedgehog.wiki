@@ -1,3 +1,26 @@
+**Latest Packages available from: ppa:dns-stats/presenter
+
+**Source code available at:      https://github.com/dns-stats/hedgehog
+
+**Documentation: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+
+**Upgrade procedure: [Upgrade] (https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
+
+
+### 2016-10-13: 2.3.0 is released
+
+Please note this release updates the License to MPL!
+
+Changelog:
+* Improved error handling when trying to insert invalid data into db 
+* Renamed Node Statistics to Query Statistics in plot dropdown
+* New configuration option to hide 'node' selection on web interface
+* Add new graph for Server IP address vs transport (UDP/TCP)
+* Changed license to MPL
+* Added ability to re-name and remove nodes
+* Tested with Postgesql-9.6
+
+
 ### 2016-10-13: 2.3.0 is released
 
 **Latest Packages available from: ppa:dns-stats/presenter
