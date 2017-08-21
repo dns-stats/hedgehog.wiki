@@ -4,7 +4,7 @@
 
 Hedgehog is an alternative to the DSC presenter application which can be used to display real time statistics for DNS traffic.
 
-Hedgehog was initially developed for [ICANN](http://www.icann.org/) by [Sinodun IT](http://sinodun.com/) and is now being released open source under the Apache License, Version 2.0. For more on Hedgehog see the [[About]] page
+Hedgehog was initially developed for [ICANN](http://www.icann.org/) by [Sinodun IT](http://sinodun.com/) and is now being released open source under the MPL License. For more on Hedgehog see the [[About]] page
 
 ### See it in action:
 
