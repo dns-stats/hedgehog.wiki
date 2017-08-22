@@ -2,9 +2,9 @@
 
 * **Source code available at:**      https://github.com/dns-stats/hedgehog
 
-* **Documentation:** [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+* **Documentation:** [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
-* **Upgrade procedure:** [Upgrade] (https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
+* **Upgrade procedure:** [Upgrade](https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
 
 
 ### 2017-08-22: 2.4.0 is released
@@ -27,9 +27,9 @@ Changelog:
 
 **Source code available at:      https://github.com/dns-stats/hedgehog
 
-**Documentation: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
-**Upgrade procedure: [Upgrade] (https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
+**Upgrade procedure: [Upgrade](https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
 
 Changelog:
 * Add ability to filter the server addresses displayed in the 'By server IP
@@ -50,7 +50,7 @@ Changelog:
 
 **Source code available at:      https://github.com/dns-stats/hedgehog
 
-**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 Changelog:
 * Add a new plot for DNSKEY queries vs ASN
@@ -67,7 +67,7 @@ This is a bug fix release to address an urgent issue effecting the generation of
 
 **Source code available at:      https://github.com/dns-stats/hedgehog
 
-**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 Changelog:
 * Fix issue with database_manage_partitions script where generating tables for
@@ -81,22 +81,22 @@ Changelog:
 
 We are pleased to announce the production release of 2.1.0 (code name 'Daurain') is now available:
 
-**Download**:      [2.1.0] (https://github.com/dns-stats/hedgehog/archive/2.1.0.tar.gz)
+**Download**:      [2.1.0](https://github.com/dns-stats/hedgehog/archive/2.1.0.tar.gz)
 
 **SHA256 Checksum**: 7434ec01d068f63e09a2539c3f11fae190c5cfb2d2f6b581586dad4908127377
 
-**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 
 ### 2016-06-03: 2.1.0rc3 is released
 
 A further release candidate of Hedgehog 2.1.0 (code name 'Daurain') is now available for testing:
 
-**Download**:      [2.1.0rc3] (https://github.com/dns-stats/hedgehog/archive/2.1.0rc3.tar.gz)
+**Download**:      [2.1.0rc3](https://github.com/dns-stats/hedgehog/archive/2.1.0rc3.tar.gz)
 
 **SHA256 Checksum**: afe4b86349db7930e31d45ccf3d69a2965e15a113ca5dd5522ce078e66160647
 
-**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 **Changelog**:
 * Add option to specify number of processes for refile_and_grok to use
@@ -108,11 +108,11 @@ A further release candidate of Hedgehog 2.1.0 (code name 'Daurain') is now avail
 
 A second release candidate of Hedgehog 2.1.0 (code name 'Daurain') is now available for testing:
 
-**Download**:      [2.1.0rc2] (https://github.com/dns-stats/hedgehog/archive/2.1.0rc2.tar.gz)
+**Download**:      [2.1.0rc2](https://github.com/dns-stats/hedgehog/archive/2.1.0rc2.tar.gz)
 
 **SHA256 Checksum**: 1dc072d8b83a15df61d5e2b2e6b5bdb222fbb3182e9eb7810de425e8424093a4
 
-**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 **Changelog**:
 * Add default server for drop down as a config option
@@ -127,7 +127,7 @@ A release candidate of Hedgehog 2.1.0 (code name 'Daurain') is now available for
 
 **SHA256 Checksum**: 6b0575370dd7252f5419a0958438685642d98bb5446c0dd498eeaebe93c8e37c
 
-**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 **Changelog**:
 * Packaging update for RPostgreSQL (thanks Ondrey Sury)
@@ -136,11 +136,11 @@ A release candidate of Hedgehog 2.1.0 (code name 'Daurain') is now available for
 
 A beta release of Hedgehog 2.1.0 (code name 'Daurain') is now available for testing:
 
-**Download**:      [2.1.0b2] (https://github.com/dns-stats/hedgehog/archive/2.1.0b2.tar.gz)
+**Download**:      [2.1.0b2](https://github.com/dns-stats/hedgehog/archive/2.1.0b2.tar.gz)
 
 **SHA256 Checksum**: 27fa22ec57ca3f05e1793baed1844b8d494d6514ab21031f322a3dd964a56313
 
-**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 **Changelog**:
 * See the [release] (https://github.com/dns-stats/hedgehog/releases/tag/2.1.0b2) for a full changelog
@@ -149,11 +149,11 @@ A beta release of Hedgehog 2.1.0 (code name 'Daurain') is now available for test
 
 A release candidate of Hedgehog is now available for testing:
 
-**Download**:      [2.0.0rc2] (https://github.com/dns-stats/hedgehog/archive/2.0.0rc2.tar.gz)
+**Download**:      [2.0.0rc2](https://github.com/dns-stats/hedgehog/archive/2.0.0rc2.tar.gz)
 
 **SHA256 Checksum**: 5eda248f3fb7929b6398cee72090d048ccd698a6eeef21479f9765ab752cb881
 
-**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 **Changelog**:
 * Documentation source is added to support packaging. Users already using rc1 do not need to upgrade to this release.
@@ -163,11 +163,11 @@ A release candidate of Hedgehog is now available for testing:
 
 A release candidate of Hedgehog is now available for testing:
 
-**Download**:      [2.0.0rc1] (https://github.com/dns-stats/hedgehog/archive/2.0.0rc1.tar.gz)
+**Download**:      [2.0.0rc1](https://github.com/dns-stats/hedgehog/archive/2.0.0rc1.tar.gz)
 
 **SHA256 Checksum**: dc87e0ecb257b1cce5687cd082296750eeaa204b879009b67d1a8674551ddc51
 
-**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 **Changelog**:
 * Allow building of just the data manager or just the web interface by adding
@@ -189,11 +189,11 @@ Note: A debian package for 2.0 should be available shortly (thanks Ondrej Sury)
 
 The latest beta release of Hedgehog is now available for testing:
 
-**Download**:      [2.0.0b2] (https://github.com/dns-stats/hedgehog/archive/2.0.0b2.tar.gz)
+**Download**:      [2.0.0b2](https://github.com/dns-stats/hedgehog/archive/2.0.0b2.tar.gz)
 
 **SHA256 Checksum**: b6fe42e661524472999d7f8251ff315c74be57fe5eef0464aef0a60664ebd741
 
-**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 **Changelog**:
 * Support for Vagrant Provisioning (thanks melalj)
@@ -217,11 +217,11 @@ The latest beta release of Hedgehog is now available for testing:
 
 The first beta release of Hedgehog is now available for testing:
 
-**Download**:      [2.0.0b1] (https://github.com/dns-stats/hedgehog/archive/2.0.0b1.tar.gz)
+**Download**:      [2.0.0b1](https://github.com/dns-stats/hedgehog/archive/2.0.0b1.tar.gz)
 
 **SHA256 Checksum**: 7e862e39a8b563ed1bf262d0e92af3cf5e2e65523fda0bdcc243f01810b672f1
 
-**Documentation**: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 **Changelog**:
 * Database schema changes: Plot table split into 3 and replaced by a view. Added explicit handling of plots based on 2 datasets. ****** Database version bumped - not backwards compatible *****
