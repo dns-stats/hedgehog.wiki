@@ -23,13 +23,13 @@ Changelog:
 
 ### 2016-10-13: 2.3.0 is released
 
-**Latest Packages available from: ppa:dns-stats/presenter
+**Latest Packages available from:** ppa:dns-stats/presenter
 
-**Source code available at:      https://github.com/dns-stats/hedgehog
+**Source code available at:**      https://github.com/dns-stats/hedgehog
 
-**Documentation: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation:** [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
-**Upgrade procedure: [Upgrade](https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
+**Upgrade procedure:** [Upgrade](https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
 
 Changelog:
 * Add ability to filter the server addresses displayed in the 'By server IP
@@ -63,11 +63,11 @@ This is a bug fix release to address an urgent issue effecting the generation of
 
   sudo -u hedgehog hedgehogctl database_manage_partitions -m 2016-09
 
-**Latest Packages available from: ppa:dns-stats/presenter
+**Latest Packages available from:** ppa:dns-stats/presenter
 
-**Source code available at:      https://github.com/dns-stats/hedgehog
+**Source code available at:**      https://github.com/dns-stats/hedgehog
 
-**Documentation**: [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
+**Documentation:** [GitHub Wiki Documenation](https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
 Changelog:
 * Fix issue with database_manage_partitions script where generating tables for
