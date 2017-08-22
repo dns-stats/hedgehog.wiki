@@ -1,13 +1,13 @@
-**Latest Packages available from: ppa:dns-stats/presenter
+* **Latest Packages available from:** ppa:dns-stats/presenter
 
-**Source code available at:      https://github.com/dns-stats/hedgehog
+* **Source code available at:**      https://github.com/dns-stats/hedgehog
 
-**Documentation: [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
+* **Documentation:** [GitHub Wiki Documenation] (https://github.com/dns-stats/hedgehog/wiki/Documentation)
 
-**Upgrade procedure: [Upgrade] (https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
+* **Upgrade procedure:** [Upgrade] (https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
 
 
-### 2016-10-13: 2.3.0 is released
+### 2017-08-22: 2.4.0 is released
 
 Please note this release updates the License to MPL!
 
