@@ -12,9 +12,9 @@ http://hedgehog.dns.icann.org/
 
 ### Latest release
 
-**Update 2017-08-22**
+**Update 2018-05-10**
 
-2.4.0: The 2.4.0 release of Hedgehog is available - see the [[NEWS]] page for more details. The 2.4 release is code named 'Bare-bellied'.
+2.4.1: The 2.4.1 release of Hedgehog is available - see the [[NEWS]] page for more details. The 2.4 release is code named 'Bare-bellied'.
 
 Debian packages are available from ppa:dns-stats/presenter.
 

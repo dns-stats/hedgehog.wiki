@@ -6,6 +6,12 @@
 
 * **Upgrade procedure:** [Upgrade](https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
 
+### 2018-05-10: 2.4.1 is released
+
+* The only change is an update to the packaging that switches the postgres 9.3
+  packages from 'depends' to 'suggests' to allow the user to choose the DB 
+  version.
+
 
 ### 2017-08-22: 2.4.0 is released
 
