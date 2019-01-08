@@ -6,6 +6,14 @@
 
 * **Upgrade procedure:** [Upgrade](https://github.com/dns-stats/hedgehog/wiki/Hedgehog_Upgrade_Guide_(to_Packages).pdf)
 
+### 2019-01-08: 2.4.2 is released
+
+* Improve validation of URL parameters to fix a SQL injection attack. The attack
+  can potentially leak data available to the user that the web server connects
+  to the database as. In the default configuration this is the 'www-data'
+  read-only user with access to only the Hedgehog database.
+
+
 ### 2018-05-10: 2.4.1 is released
 
 * The only change is an update to the packaging that switches the postgres 9.3
